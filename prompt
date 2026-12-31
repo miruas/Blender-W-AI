@@ -1,0 +1,1062 @@
+I want you to create an exceptionally realistic cinematic automotive animation using Blender. The main subject will be a Lamborghini Aventador SVJ Black Ghost.
+
+I already have the car model, and you can use whichever of the following formats provides the best results:
+
+- `aventador_svj_black-ghosttm.glb`
+- `aventador-svj-black-ghosttm(.blend).zip`
+- `aventador_svj_black-ghosttm(.gltf).zip`
+
+You can use additional high-quality premade assets, photogrammetry scans, architectural models, PBR textures and environmental assets wherever necessary.
+
+I want the final result to feel like a professionally filmed, extremely high-budget automotive commercial. The level of realism should be convincing enough that someone watching the video for the first time might genuinely believe it was filmed with a real Lamborghini, a real driver and a professional cinema camera.
+
+The entire animation should have a dark, mysterious, luxurious and slightly melancholic atmosphere.
+
+You have complete creative freedom regarding artistic decisions and technical implementation, as long as you respect the following requirements.
+
+# 1. Overall concept and cinematography
+
+The video begins at a modern gas station at night during rainy, slightly stormy weather.
+
+A black Lamborghini Aventador SVJ is parked beneath the illuminated gas station canopy. The surrounding environment is dark, with a full moon partially visible through moving clouds. The contrast between the artificial lighting of the gas station and the darkness of the surrounding environment should immediately establish a cinematic atmosphere.
+
+The opening should feel as though we are experiencing everything through the driver's own eyes.
+
+Imagine standing a few meters away from your Lamborghini, slightly behind it and offset toward one side. From this position, you can appreciate the aggressive rear design, the illuminated taillights, the massive rear wing, the rear wheel, the muscular fender and part of the side profile.
+
+The car is parked at a slight angle relative to the camera, creating a natural three-quarter composition. Behind it, we can see the fuel dispensers, structural columns, illuminated convenience store and other elements of the gas station.
+
+The camera should already be moving from the first frame, slowly and naturally approaching the vehicle.
+
+There should be a subtle sense of human presence behind the camera. Small changes in head orientation, natural body movement, breathing and physical inertia should make the perspective feel believable.
+
+I don't want an unnecessary establishing shot showing the driver from a distance. Begin directly from the driver's first-person perspective.
+
+Initially, the viewer is looking at the Lamborghini. After a short moment, the driver raises their arm and looks down at an incredibly detailed mechanical wristwatch.
+
+The camera naturally follows this movement, gradually approaching the watch until the circular dial occupies almost the entire frame.
+
+As the watch approaches the camera, its hands begin rotating extremely quickly, creating the sensation that time itself is accelerating.
+
+The circular watch dial then transitions seamlessly into the spinning rear wheel of the Lamborghini, which is now traveling at extremely high speed through a dark, rainy forest road.
+
+From this point onward, the video becomes an aggressive but elegant cinematic automotive edit, featuring multiple carefully choreographed tracking shots.
+
+After the driving sequence, the Lamborghini reaches the end of the road, crashes through a small barrier and launches into a large body of water.
+
+The camera continues rising while observing the impact from behind.
+
+Once the initial water disturbance begins settling, the camera rapidly zooms away from the Earth's surface, traveling through the atmosphere and eventually revealing the entire planet from outer space.
+
+The film concludes with a sophisticated cinematic reveal of the title **GPT 6.3 — ASTRA**.
+
+The complete video should be exactly **40.500 seconds long**.
+
+# 2. Opening — Wireframe-to-reality transformation
+
+I want to introduce a creative transformation during the first 1.500 seconds of the video.
+
+The Lamborghini and the entire gas station should gradually transition from an elegant three-dimensional wireframe representation into complete photorealism.
+
+The camera movement must remain continuous throughout this transformation.
+
+### 0.000–0.450 seconds
+
+The scene begins in an almost completely black atmosphere.
+
+The Lamborghini, fuel pumps, canopy, columns, convenience store, ground and surrounding architecture are visible through delicate silver-white wireframe lines.
+
+The Lamborghini's wireframe should be more prominent than the surrounding environment.
+
+The lines should elegantly describe the vehicle's geometry, particularly its aerodynamic surfaces, sharp body lines, wheels, air intakes, rear wing and distinctive silhouette.
+
+Simplify the wireframe aesthetically. Avoid excessive triangulation, unnecessarily dense topology, flickering and visual clutter.
+
+### 0.450–0.800 seconds
+
+The Lamborghini's red rear lights suddenly illuminate.
+
+Everything else remains entirely wireframe.
+
+Introduce subtle red reflections and physically plausible light interaction around the illuminated taillights.
+
+This moment should feel mechanical, powerful and intentional.
+
+### 0.800–1.100 seconds
+
+Beginning from the taillights, the vehicle's real materials start spreading organically across its body.
+
+The glossy black paint, carbon fiber, glass, metallic components, wheels, tires and environmental reflections progressively emerge.
+
+The transformation should follow the actual three-dimensional surfaces of the vehicle.
+
+### 1.100–1.200 seconds
+
+The Lamborghini is now completely photorealistic, while the entire surrounding environment remains wireframe.
+
+Hold this visual contrast briefly.
+
+### 1.200–1.500 seconds
+
+The transformation spreads outward from the vehicle, through its contact points with the ground and across the entire gas station.
+
+The concrete, architecture, fuel pumps, glass, lighting, rain, wet surfaces and reflections progressively become realistic.
+
+**At exactly 1.500 seconds, the wireframe transformation must be completely finished.**
+
+From this moment onward, there must be absolutely no remaining wireframe lines.
+
+Generate this effect directly from the real Blender geometry and materials. Avoid simple crossfades, generic screen wipes, glitches, holographic effects or excessive visual effects.
+
+### 1.500–2.600 seconds
+
+Continue the smooth cinematic camera movement through the fully photorealistic environment.
+
+Allow the viewer to appreciate the Lamborghini's appearance, its reflections and the surrounding gas station.
+
+At exactly 2.600 seconds, the driver's gloved hand begins entering the frame.
+
+# 3. Gas station environment
+
+I want the gas station to look like a real, modern German gas station.
+
+Use actual gas station architectural plans and realistic construction dimensions as the foundation of the environment.
+
+Pay attention to the physical placement and proportions of every element.
+
+Include realistic fuel islands, dispensers, protective bollards, concrete curbs, structural columns, canopy panels, lighting fixtures, drainage systems, safety equipment and convenience store architecture.
+
+The convenience store should have a believable interior with shelving, products, warm interior lighting and realistic glass reflections.
+
+The station must feel modern, premium, clean and actively used.
+
+The canopy should realistically protect the area underneath it from direct rainfall. Rain should fall naturally around the exposed areas, with occasional wind-driven droplets entering near the edges.
+
+Some sections of the ground underneath the canopy should still be wet due to water transported by vehicles, wind and surrounding drainage.
+
+## Personalized details
+
+Place a professionally designed illuminated sign above the convenience store entrance displaying:
+
+**SIXTHREE**
+
+Directly beneath it, in smaller but clearly readable lettering:
+
+**miruas & blender**
+
+Both elements should appear naturally integrated into the architecture and visual identity of the station.
+
+Place a realistic illuminated fuel-price sign in the background, positioned where drivers approaching from the road would naturally see it.
+
+Use exactly the following prices:
+
+```text
+SUPER E10       1,84⁹ €
+SUPER E5        1,90⁹ €
+SUPER PLUS 98   1,99⁹ €
+DIESEL          2,06⁹ €
+```
+
+The visible fuel dispensers should be numbered **60** and **63**.
+
+The fuel pump display should show:
+
+```text
+Preis (€/L)    1,999
+
+Liter         63,000
+
+Betrag (€)   125,94
+```
+
+Use realistic display technology, typography, glass depth, illumination and German numerical formatting.
+
+## License plate
+
+The Lamborghini should have a realistic German license plate reading:
+
+**MI RU 63**
+
+Recreate the correct German license plate typography, embossed characters, registration seals, inspection sticker, EU strip, reflective material, mounting hardware and physical proportions.
+
+Pay particular attention to the shadows between the license plate, its mounting frame and the Lamborghini's rear bumper.
+
+The plate should feel physically attached to the vehicle.
+
+# 4. Environmental realism and imperfections
+
+I want to eliminate the excessively perfect, sterile and plastic appearance associated with computer-generated environments.
+
+Every visible surface should have its own physical characteristics, microscopic imperfections, roughness variations and natural signs of use.
+
+These details should remain subtle. The station must still look premium and well maintained.
+
+## Concrete and wet surfaces
+
+Create realistic gas station concrete featuring:
+
+- Real-world-scale microscopic pores
+- Irregular fine cracks
+- Natural aggregate structure
+- Physically detailed slab joints
+- Extremely subtle height differences
+- Local roughness variation
+- Faint tire marks
+- Minor oil and fuel stains
+- Micro-abrasions
+- Worn painted markings
+- Natural material transitions surrounding drainage channels
+
+The distribution of water should make physical sense.
+
+Account for surface elevation, slope, drainage, shelter, rainfall exposure and water accumulation.
+
+I want to see slightly damp matte concrete, thin reflective water films, small irregular puddles and rougher regions that naturally break up reflections, all within the same environment.
+
+Avoid making the entire ground equally reflective.
+
+The reflections of the Lamborghini, ceiling lights, fuel pumps and architectural elements should vary naturally according to local surface conditions.
+
+## Fuel pumps
+
+The fuel dispenser directly behind the Lamborghini is particularly important because it occupies a significant portion of the opening composition.
+
+Each component must have a distinct physical material.
+
+Rubber hoses should feature fine rubber texture, subtle surface irregularities, natural deformation at bending points and controlled specular response.
+
+Fuel nozzles should contain realistic injection-molded plastic, slightly polished gripping areas, metal components with micro-scratches and subtle edge wear.
+
+The dispenser body should resemble painted industrial metal, featuring actual panel gaps, realistic bevels, screws, recessed sections and natural contact shadows.
+
+The displays should have physical glass covers, environmental reflections, minimal surface contamination and visible depth between the glass and the underlying display.
+
+## Columns, ceiling and architecture
+
+Introduce realistic painted-metal or composite-panel materials.
+
+Include panel seams, minor scratches, local roughness differences, subtle rain streaks, dirt accumulation near ground level, small manufacturing tolerances and physically appropriate bevels.
+
+Improve the interaction between ceiling-mounted LED fixtures and surrounding materials.
+
+Create convincing indirect illumination and contact shadows beneath the canopy.
+
+Avoid visibly deforming large architectural structures.
+
+## Glass and storefront
+
+Use physically accurate Fresnel reflections, realistic transmission of warm interior lighting, subtle water droplets and minimal roughness variation.
+
+Ensure that the glass, metal, plastic, wood and concrete remain visually distinguishable.
+
+Use efficient procedural masks, bump mapping, normal maps and physically based texture systems wherever possible.
+
+# 5. Driver animation and first-person camera movement
+
+The driver should be wearing a premium black driving glove and a dark jacket.
+
+At 2.600 seconds, the driver's arm gradually enters the lower portion of the frame.
+
+Imagine naturally raising your left wrist to check the time while standing in front of your car.
+
+The movement should begin from the shoulder and elbow, with the forearm gradually lifting and rotating inward.
+
+The hand should remain slightly relaxed, with subtle finger movement, realistic wrist articulation and natural muscular tension.
+
+The wrist rotates until the watch face becomes comfortably visible.
+
+The camera should respond to this movement as though it represents the driver's actual head and eyes.
+
+Initially, the camera is still looking toward the Lamborghini. As the arm rises, the driver's attention gradually shifts toward the wrist.
+
+The camera tilts downward through a smooth curved trajectory, moving slightly forward while the wrist simultaneously approaches the face.
+
+The Lamborghini and the gas station gradually move toward the edges of the composition and become increasingly distant in perspective.
+
+The watch becomes the main visual subject.
+
+Avoid robotic movement, abrupt camera rotations, zigzag trajectories and perfectly symmetrical animation.
+
+The movement should contain subtle anticipation, acceleration, deceleration and physical inertia.
+
+The camera and arm should feel like interconnected parts of the same human movement.
+
+## Wide-angle and fisheye perspective
+
+I particularly want a subtle curved, immersive camera perspective resembling footage captured through a high-quality helmet-mounted action camera.
+
+This effect should become especially noticeable as the driver looks at the wristwatch.
+
+As the watch gets closer to the camera, it should grow dramatically within the composition.
+
+The watch itself should appear large and incredibly detailed, while the remainder of the arm, the driver's body, the Lamborghini and the background appear progressively farther away.
+
+The perspective difference between nearby and distant objects should become increasingly pronounced.
+
+Use a combination of:
+
+- Physical camera dolly-in
+- Wide-angle optics
+- Gradual focal-length changes
+- Subtle barrel distortion
+- Natural perspective expansion
+- Realistic focus transitions
+- Controlled depth of field
+
+The edges of the image should develop a slight optical curvature while the center remains sharp and readable.
+
+Do not physically deform the wristwatch or human anatomy to achieve this effect.
+
+Avoid a simple digital zoom.
+
+Allow the lens characteristics to evolve gradually throughout the movement.
+
+# 6. Driver, glove and clothing realism
+
+I want the visible arm, glove and clothing to reach the highest possible level of realism, particularly because they will be seen from extremely close distances.
+
+The human arm should have anatomically correct proportions, believable muscle deformation, tendon movement, natural skin compression and realistic wrist articulation.
+
+Include subtle skin pores, fine body hair, veins, natural color variation and realistic subsurface scattering.
+
+The watch strap should create believable pressure against the wrist.
+
+The glove should be constructed from premium black leather and suede, with realistic stitching, individual finger panels, perforations, reinforced sections, folded edges, wrinkles and subtle metallic fastening details.
+
+The glove must deform naturally during hand and wrist movement.
+
+The jacket should feature realistic fabric weave, layered cuffs, seams, stitching, natural folds and tension around the elbow and shoulder.
+
+The sleeve should interact naturally with the glove and wristwatch.
+
+Prevent clipping between all components.
+
+# 7. The mechanical astronomical wristwatch
+
+I want an extraordinary, highly complicated luxury mechanical wristwatch combining astronomy, mathematics and precision engineering.
+
+The watch should have a dark brushed-metal case with an understated but distinctive bezel.
+
+Instead of a conventional solid dial, use a deeply layered skeletonized architecture that reveals different parts of the mechanism at different depths.
+
+Every layer should reveal another detail beneath it.
+
+## Astronomy
+
+The upper portion of the dial should contain a physically three-dimensional Moon, with approximately half of its surface in darkness.
+
+Create a midnight-blue celestial surface featuring finely engraved star maps, delicate gold lines and intersecting elliptical orbital paths.
+
+Small metallic spheres should suggest celestial bodies traveling along their orbits.
+
+The assembly should resemble a miniature mechanical celestial atlas.
+
+## Mathematical elegance
+
+Integrate a golden-ratio spiral into the lower-right section of the dial.
+
+Use concentric rings, geometric intersections, carefully measured asymmetry and precise angles.
+
+Mathematics should form an integral part of the watch's architecture.
+
+## Layered mechanical intelligence
+
+Beneath the dial, reveal interconnected gears, mechanical bridges, ruby-colored jewel bearings, balance mechanisms, fine springs and precision-machined components.
+
+The upper layer represents time.
+
+The middle layer represents celestial mechanics.
+
+The lower layer reveals the engineering that makes everything possible.
+
+Use a controlled palette of anthracite, midnight blue, aged gold and cool metallic tones.
+
+Create realistic brushed surfaces, polished bevels, machining marks and sapphire crystal reflections.
+
+Do not include logos, brand names, digital screens or artificial illumination.
+
+## Accelerated time
+
+As the camera approaches the watch and shortly before transitioning into the driving sequence, accelerate the minute hand and hour hand to exactly **4,200 times their normal real-world speed**.
+
+Preserve the correct mechanical relationship between the hands.
+
+The acceleration should develop smoothly and create a powerful cinematic sensation that time is rapidly passing.
+
+# 8. Watch-to-wheel match cut
+
+This transition is one of the most important moments in the entire animation.
+
+As the camera continues approaching the wristwatch, gradually align the optical axis of the camera with the center of the dial.
+
+The circular watch face should become increasingly dominant until its outer bezel occupies almost the entire composition.
+
+At the peak of the accelerated mechanical movement, transition directly into the rotating rear wheel of the Lamborghini.
+
+The center of the watch must align precisely with the center of the wheel hub.
+
+The outer diameter of the bezel should correspond visually to the circular structure of the wheel.
+
+Use matching rotational movement, perspective, scale, framing and motion direction to create an almost invisible match cut.
+
+The viewer should experience the transition as one continuous movement through time and speed.
+
+Do not transition into an interior dashboard clock.
+
+Immediately following the transition, the Lamborghini should already be traveling at high speed through the dark forest.
+
+The camera begins extremely close to the spinning wheel, revealing the rim, tire, brake assembly, surrounding bodywork and water being displaced from the wet asphalt.
+
+Gradually allow the camera to move outward, revealing the rear fender, side profile and surrounding environment.
+
+# 9. High-speed driving sequence
+
+The driving sequence should have the rhythm and energy of a professionally edited cinematic automotive video.
+
+Combine close-up tracking shots, low-angle side tracking, aggressive frontal compositions and rear pursuit shots.
+
+Every camera angle should emphasize a different characteristic of the Lamborghini's design.
+
+The transitions should feel deliberate, smooth and synchronized with the music.
+
+## Rear-quarter tracking
+
+Begin with a close view of the rapidly rotating rear wheel.
+
+The camera tracks alongside the vehicle, gradually revealing the enormous rear fender, aerodynamic side intake, carbon-fiber elements, glossy black bodywork and rear wing.
+
+The surrounding road surface should move rapidly beneath the camera.
+
+The suspension should respond subtly to imperfections in the asphalt.
+
+The rotating wheel should visibly displace water, creating a trail of droplets and fine aerodynamic mist.
+
+## Low-angle side tracking
+
+Around the 10–12.5-second region, transition into a wider side-tracking shot.
+
+Position the camera relatively close to the ground on the roadside, moving parallel to the Lamborghini.
+
+The camera should capture the vehicle's complete or nearly complete side profile.
+
+The Lamborghini must remain stable and visually dominant within the composition while the background moves rapidly behind it.
+
+Use a slightly lower camera position to emphasize its aggressive stance, low roofline and proximity to the road.
+
+Place several clusters of natural roadside vegetation between the camera and the car.
+
+Include a mixture of shorter grass and taller individual blades.
+
+These foreground elements should pass extremely quickly across the lower portions of the frame, creating powerful depth, parallax and physically accurate motion blur.
+
+Vary the height, density, orientation and distribution of the vegetation.
+
+Prevent the grass from obscuring important vehicle details for prolonged periods.
+
+The road surface should remain visible without becoming the dominant subject.
+
+## Frontal tracking
+
+Transition into dynamic frontal tracking shots.
+
+Position the camera ahead of the vehicle, traveling backward at a speed consistent with the Lamborghini's forward movement.
+
+Begin with a slightly offset front three-quarter perspective that reveals the headlights, front splitter, hood geometry and one side of the vehicle.
+
+Gradually develop a more aggressive frontal composition.
+
+The Lamborghini should feel as though it is continuously approaching the viewer at extreme speed.
+
+Use subtle changes in camera distance, height and lateral position to emphasize the vehicle's sharp geometry.
+
+The headlights must interact realistically with the rain, wet asphalt and surrounding vegetation.
+
+The rain should never resemble an artificial speed-line effect.
+
+## Rear tracking and pursuit
+
+Transition toward the rear of the Lamborghini, emphasizing the red taillights, wide rear tires, carbon-fiber diffuser, exhaust system and massive rear wing.
+
+The camera should follow the vehicle closely enough to capture surface reflections, water spray and aerodynamic details.
+
+Gradually widen the composition as the vehicle approaches the end of the road.
+
+After approximately 21 seconds, maintain the established tracking direction behind the car.
+
+Do not move the camera across to the opposite side of the vehicle.
+
+Begin a slow, continuous elevation of the camera while preserving the rear-facing perspective.
+
+# 10. Vehicle speed and physical movement
+
+The Lamborghini should genuinely feel as though it is traveling at approximately **150–200 km/h**.
+
+I want the viewer to feel the speed, power and aggressive character of the Aventador SVJ.
+
+Increase the relative movement of the asphalt, road markings, trees, grass and surrounding environmental objects accordingly.
+
+Use physically consistent world-space movement.
+
+The vehicle's displacement, wheel rotation, camera translation and environmental parallax must correspond to one another.
+
+Calculate wheel rotation from the actual vehicle speed and effective tire radius.
+
+The vehicle should exhibit believable suspension movement, weight transfer, aerodynamic loading, subtle chassis vibration and natural responses to road irregularities.
+
+The camera should remain sufficiently stable to preserve the readability of the vehicle.
+
+Introduce controlled organic camera shake throughout the driving sequence, particularly between the side-tracking and rear-pursuit shots.
+
+The side-tracking sequence should contain slightly stronger vibration.
+
+The movement should resemble a professional automotive camera rig traveling over a real road at high speed.
+
+Avoid repetitive procedural shaking, excessive motion blur and artificially accelerated playback.
+
+Create the sensation of speed through real relative movement, environmental scale, camera behavior and sound design.
+
+# 11. Forest road and nighttime atmosphere
+
+The road should pass through a dense, dark forest at night.
+
+There must be no artificial streetlights.
+
+The full moon, vehicle headlights, taillights and natural atmospheric scattering should provide the primary illumination.
+
+The moonlight should be relatively dim but visually beautiful, creating subtle cool illumination across the wet road, tree silhouettes and vehicle bodywork.
+
+Introduce natural openings between the trees so that moonlight occasionally reaches the Lamborghini directly.
+
+Create realistic variation in tree species, size, orientation, branch structure, foliage density and ground vegetation.
+
+Include real-world-style roadside delineator posts with retroreflective surfaces.
+
+As the vehicle approaches, these reflective sections should become visible under the headlights and rapidly disappear as the Lamborghini passes them.
+
+The road markings should feature subtle imperfections, worn paint, irregular edges, small missing fragments and localized variations in thickness, color and roughness.
+
+The wet asphalt should contain realistic aggregate detail, varying water-film thickness and small irregular puddles.
+
+Avoid uniformly glossy road surfaces.
+
+Introduce subtle wind movement in the grass, foliage and surrounding forest.
+
+# 12. Automotive paint and dynamic reflections
+
+This is one of my highest-priority requirements.
+
+I want the Lamborghini's black paint to resemble an exceptionally well-polished, premium automotive finish photographed by a professional automotive cinematographer.
+
+Imagine a glossy black supercar parked beneath a gas station canopy.
+
+Across the rear fender, we can distinguish the cold color of the night sky, the dark silhouette of the canopy and sharp reflections of individual light sources.
+
+The upper portion of the door reflects the surrounding architecture, with the reflections stretching and bending according to the vehicle's geometry.
+
+The lower portion of the door reflects darker regions of the ground and surrounding structures.
+
+The rear bumper reveals subtle silhouettes of nearby objects, trees and architectural details.
+
+Some sections of the body remain almost completely black while an adjacent panel carries an extremely sharp and bright environmental reflection.
+
+The reflections change direction naturally according to each surface angle.
+
+I want the Lamborghini's aggressive geometry and muscular body lines to become visible through these changing reflections.
+
+## Multilayer automotive paint
+
+Create a physically based multilayer automotive shader containing:
+
+- Deep black automotive basecoat
+- Physically appropriate pigment response
+- High-gloss transparent clearcoat
+- Extremely subtle surface microstructure
+- Controlled orange-peel texture
+- Hydrophobic water droplets
+- Localized wetness
+
+Use the following Principled BSDF values as initial testing ranges:
+
+```text
+Base Roughness     0.12–0.25
+Coat Weight        0.85–1.00
+Coat Roughness     0.02–0.07
+Coat IOR           1.45–1.55
+```
+
+Optimize these values according to actual render results.
+
+Ensure that the clearcoat remains optically distinct from the basecoat.
+
+Prevent excessive bump strength, normal maps or wetness shaders from destroying the sharpness of the reflections.
+
+Orange peel should only become noticeable at close range and appropriate reflection angles.
+
+Keep the paint deep black, premium and glossy.
+
+Avoid gray plastic, satin black, excessively metallic or chrome-like appearances.
+
+## Moving environmental reflections
+
+During the forest sequence, I want dark tree silhouettes, openings between branches, moonlit patches of sky and roadside objects to move naturally across the vehicle's bodywork.
+
+When the Lamborghini enters a densely wooded section, much of its surface should become deeply black.
+
+When it passes through an opening, a broad, clean reflection of the cold sky should appear across the hood.
+
+This reflection should travel across the bodywork, change shape according to the vehicle's geometry and gradually disappear as the car reenters the shadows.
+
+During side-tracking shots, environmental reflections should rapidly flow across the doors, fenders and side air intakes.
+
+During close rear shots, the movement of trees, sky and road surroundings should remain recognizable in the bumper and spoiler reflections.
+
+Ensure that surrounding geometry contributes correctly to glossy rays.
+
+Use carefully controlled invisible reflection geometry or reflection cards where necessary.
+
+All reflections must remain consistent in world space.
+
+Avoid permanent white highlight strips or artificial reflections that appear attached to the vehicle.
+
+## Carbon fiber, glass and wheels
+
+Create a clear-coated carbon-fiber material with a realistic fine woven structure visible at appropriate viewing angles.
+
+The spoiler, diffuser and aerodynamic components should remain visually distinct from the glossy automotive paint.
+
+Use physically accurate Fresnel behavior for the windows, with realistic environmental reflections and localized optical distortion from water droplets.
+
+Keep the wheels significantly darker than the surrounding bodywork.
+
+The rims must retain controlled dark-metal reflections.
+
+The tires should resemble genuine wet rubber with realistic roughness and surface texture.
+
+Avoid excessively bright or shiny wheels.
+
+# 13. Physically realistic tire spray
+
+The Lamborghini is traveling through heavy rain on completely wet asphalt.
+
+I want all four tires to visibly evacuate water from the road surface and generate realistic aerodynamic turbulence.
+
+Create at least three distinct layers of water behavior.
+
+## Layer 1 — Contact patch splash
+
+Generate dense, small water particles directly from the tire-road contact region.
+
+Water should be expelled laterally from the edges of the tire.
+
+These droplets should remain close to the ground, move at high velocity and have relatively short lifetimes.
+
+Their density should depend on the local amount of water on the road.
+
+## Layer 2 — Rotational water ejection
+
+Simulate water being carried around the rotating tire and subsequently ejected upward and backward.
+
+Use varied droplet sizes and physically appropriate initial velocities.
+
+Account for wheel rotation, vehicle movement, gravity, air resistance, wheel arches, fenders and nearby vehicle geometry.
+
+## Layer 3 — Aerodynamic water mist
+
+Create a fine trail of atomized water behind the Lamborghini.
+
+The mist should begin close to the ground, expand through aerodynamic turbulence and gradually decrease in density with distance.
+
+Introduce realistic turbulence around the rear bumper and diffuser.
+
+The water trail should respond to vehicle speed, airflow and road wetness.
+
+## Physical behavior
+
+Anchor water emission to the actual wheel positions.
+
+Calculate wheel rotation and vehicle velocity accurately.
+
+Avoid adding vehicle velocity twice when calculating particle motion.
+
+Differentiate front and rear tire spray behavior.
+
+Prevent particles from passing through the road or vehicle geometry.
+
+When the wheels lose contact with the ground, stop new road-spray emission immediately while allowing previously emitted droplets to continue their natural trajectories.
+
+## Lighting interaction
+
+The red taillights should subtly illuminate nearby water droplets, creating controlled red scattering beneath and behind the rear bumper.
+
+Water displaced by the front tires should interact with the headlights and surrounding illumination.
+
+Droplets should produce small specular highlights at appropriate angles, become more visible when backlit and gradually disappear in darker regions.
+
+Avoid smoke-like spray, white cotton-like clouds, dry ice or excessively dense fog.
+
+The effect should clearly communicate that the vehicle is traveling through water while preserving the visibility of the Lamborghini.
+
+# 14. Rain, wind and weather realism
+
+Create a genuinely three-dimensional rain system with physically believable droplet distribution and movement.
+
+Use different droplet sizes, with smaller droplets occurring more frequently and larger droplets appearing more irregularly.
+
+Relate falling velocity to droplet size.
+
+Introduce subtle variations in wind speed, direction and turbulence.
+
+Calculate rain-streak length using camera movement, shutter duration and the actual relative velocity of the droplets.
+
+Particularly during the frontal tracking sequence, reduce the visual prominence of large, bright foreground rain streaks by approximately 20–25%.
+
+Maintain the overall heavy-rain atmosphere.
+
+Nearby droplets should occasionally become naturally defocused.
+
+Midground droplets should interact with the headlights, taillights, vehicle surfaces and illuminated environment.
+
+Distant rainfall should gradually lose contrast and contribute to atmospheric depth.
+
+Avoid repetitive parallel patterns and artificial two-dimensional rain overlays.
+
+## Water droplets on the Lamborghini
+
+Create realistic, physically scaled water droplets on the paint, carbon fiber and windows.
+
+Account for hydrophobic surface behavior, gravity, surface inclination and aerodynamic airflow.
+
+As the vehicle accelerates, some droplets should move across the bodywork, merge together and form small flowing water trails.
+
+The behavior of water on glass should differ from its behavior on painted surfaces.
+
+Create subtle localized refraction without destroying the sharpness of the primary environmental reflections.
+
+# 15. Lake approach and barrier collision
+
+Toward the end of the driving sequence, the forest begins opening up.
+
+The road leads toward a large lake or coastal body of water.
+
+From behind the Lamborghini, the viewer gradually begins to see the dark water surface extending toward the horizon.
+
+The full moon creates a subtle, fragmented reflection across the water.
+
+The water should already contain small waves, irregular ripples and wind-driven movement before the vehicle arrives.
+
+Create a believable shoreline containing wet earth, rocks, vegetation and natural terrain.
+
+The end of the road should resemble a small pier, elevated road termination or lakeside access point.
+
+Place a few lightweight warning barriers and signs near the road's edge.
+
+The Lamborghini continues approaching this area at full speed.
+
+The camera remains behind the car and gradually begins rising before the collision.
+
+Around the 22-second region of the driving choreography, the Lamborghini crashes through the barriers.
+
+The barriers should react realistically to the impact, breaking apart, rotating and being displaced according to the vehicle's momentum.
+
+Do not introduce artificial slow motion before or during the barrier collision.
+
+The movement must continue at normal speed.
+
+# 16. Vehicle entering the water
+
+The Lamborghini launches from the end of the road and travels briefly through the air.
+
+Its wheels must continue spinning naturally during the airborne phase.
+
+Simulate the vehicle's trajectory according to its forward velocity, mass distribution, inertia, gravity and aerodynamic behavior.
+
+The suspension should extend naturally as the wheels lose contact with the ground.
+
+The camera must continue following the vehicle from behind without any scene change.
+
+At the exact moment of first contact with the water, introduce a subtle cinematic slowdown.
+
+I want an exceptionally realistic water impact.
+
+The Lamborghini's mass and velocity should produce a convincing physical reaction containing:
+
+- Initial water displacement
+- A developing bow wave
+- Large asymmetric splash sheets
+- Secondary droplet breakup
+- Aerated water and foam
+- Turbulent surface motion
+- Expanding waves
+- Water falling back under gravity
+- Interaction with the existing wind-driven waves
+- Progressive submersion of the vehicle
+
+Avoid generic explosion-shaped water effects.
+
+The vehicle should progressively disappear beneath the surface while the headlights and taillights remain active.
+
+Light should scatter through the water, spray and foam according to physically plausible optical behavior.
+
+Do not cut to an underwater camera.
+
+Continue elevating the existing rear-facing camera while the vehicle disappears beneath the water.
+
+Allow the initial violence of the impact to gradually decrease.
+
+# 17. Rapid zoom-out into outer space
+
+Once the water disturbance begins settling, initiate an extremely fast cinematic zoom-out.
+
+The camera should rapidly escape the Earth's surface.
+
+Begin with the visible lake, surrounding terrain and expanding waves.
+
+As the camera accelerates upward, progressively reveal the surrounding forest, regional landscape, larger geographical formations and atmospheric cloud layers.
+
+The scale of the environment should continuously expand until the Earth's curvature becomes visible.
+
+Continue traveling through the atmosphere until the entire planet is revealed against the darkness of outer space.
+
+Maintain convincing spatial continuity throughout this sequence.
+
+Use realistic atmospheric scattering, increasing distance haze, changing perspective, cloud coverage and geographical scale.
+
+Avoid obvious scene cuts, abrupt texture changes, excessive radial blur and artificial-looking scale transitions.
+
+The Earth should begin rotating around its axis as soon as the planetary zoom-out begins.
+
+Synchronize the rotation with the camera movement.
+
+The planet should rotate relatively quickly until approximately 31–32 seconds, then gradually slow down through a smooth ease-out.
+
+Maintain extremely subtle planetary rotation throughout the remaining animation.
+
+The Earth should never appear completely static.
+
+# 18. GPT 6.3 — ASTRA ending
+
+The final ten seconds should feel like the cinematic reveal of a major technology launch.
+
+Create a breathtaking, photorealistic view of Earth from outer space.
+
+The planet should contain extremely detailed continental geography, realistic ocean colors, layered clouds, cloud shadows, atmospheric scattering and nighttime city lights.
+
+The night side of Earth should reveal intricate networks of warm urban illumination.
+
+A thin blue atmospheric rim should separate the planet from the darkness of space.
+
+Introduce a carefully controlled sunrise emerging from behind the Earth's curvature.
+
+The sunlight should illuminate the atmosphere naturally, creating a sophisticated balance between cold blue tones, deep darkness and warm highlights.
+
+The background should contain deep black space, subtle stars and extremely restrained cosmic dust.
+
+Introduce minimal stellar parallax and atmospheric movement.
+
+## Title reveal
+
+Reveal the following typography:
+
+**GPT 6.3**
+
+**ASTRA**
+
+Design the composition around the relationship between Earth and the title.
+
+Use premium, minimalist, futuristic typography with carefully balanced proportions, generous letter spacing and subtle physical material depth.
+
+ASTRA should be the dominant typographic element.
+
+GPT 6.3 should appear above it at a smaller scale.
+
+Use refined silver-white metallic lettering complemented by restrained gold accents.
+
+The text should emerge gradually through an elegant cinematic animation.
+
+The typography should feel naturally integrated into the surrounding space environment.
+
+## Orbital movement
+
+Introduce thin, sophisticated orbital curves surrounding the typography.
+
+Small physical celestial spheres or miniature moons should travel along these orbital paths.
+
+Give them realistic surface materials, subtle illumination and continuous orbital movement.
+
+The orbital lines themselves should contain delicate, elegant motion.
+
+Allow the Earth, celestial objects and orbital elements to remain in motion throughout the entire ending.
+
+Avoid additional slogans, HUD elements, distracting graphics and exaggerated glow.
+
+During the final 1–2 seconds, begin a synchronized fade to black and fade to silence.
+
+The film must end at exactly 40.500 seconds.
+
+# 19. Music and sound design
+
+Use the following original music file:
+
+`Just Dance (super slowed).mp3`
+
+Set the exact music source offset to **16.500 seconds**.
+
+The audio at 16.500 seconds in the original song must correspond precisely to the first frame of the animation.
+
+Preserve the original music tempo and pitch.
+
+## Opening music automation
+
+During the opening, the music should sound muffled and slightly distant while remaining clearly audible.
+
+Use a controlled low-pass filter.
+
+Keep the music sufficiently present beneath the rain, environmental ambience and wireframe sound effects.
+
+From approximately 2.650 seconds onward, gradually open the low-pass filter.
+
+By 6.200 seconds, the music should be completely clear.
+
+The transition should develop naturally alongside the wristwatch movement and driving sequence.
+
+## Driving sequence
+
+Maintain a powerful and clearly audible musical presence throughout the driving shots.
+
+Balance the music carefully against the Lamborghini's V12 engine, wet tire noise, wind and rain.
+
+The soundtrack should reinforce the aggressive character of the vehicle without masking the mechanical sound design.
+
+## Water impact
+
+At the first moment of water contact, apply a short, natural underwater-style filtering effect to the music.
+
+Create a convincing change in frequency response and spatial perception.
+
+## Space transition
+
+As the camera begins escaping the atmosphere, gradually reopen the filter.
+
+Increase the music's volume, clarity and stereo width.
+
+The music should reach its most emotionally impactful level as GPT 6.3 ASTRA is revealed.
+
+Allow the original song to continue naturally throughout the extended ending.
+
+Synchronize the final musical fade with the visual fade.
+
+## Environmental and mechanical sound design
+
+Create the remaining sound design from scratch.
+
+Obtain authentic Lamborghini Aventador SVJ V12 engine recordings and synchronize them with realistic engine RPM, throttle response, acceleration, gear changes and vehicle speed.
+
+Develop individual sound layers for:
+
+- V12 engine and exhaust
+- Wet tire friction
+- Water spray
+- Aerodynamic wind
+- Heavy rainfall
+- Rain striking the canopy
+- Storm ambience
+- Gas station ambience
+- Clothing and glove movement
+- Mechanical watch operation
+- Accelerated watch mechanisms
+- Wireframe material transformation
+- Taillight activation
+- Barrier destruction
+- Flying debris
+- Airborne vehicle movement
+- Water impact
+- Expanding waves
+- Atmospheric departure
+- Planetary reveal
+
+The wireframe transformation and taillight activation should contain minimal, premium mechanical sound effects.
+
+Do not add camera shutter sounds, artificial camera-transition effects or repetitive editing impacts.
+
+All audio transitions must remain smooth and natural.
+
+Prevent clipping, abrupt cuts, excessive compression and artificial-sounding effects.
+
+# 20. Technical implementation and quality control
+
+Use Blender Cycles and physically based rendering throughout the project.
+
+The final animation should be rendered at native 1920 × 1080 resolution, 60 FPS, using 96 samples per frame.
+
+Render each frame individually using high-quality 16-bit RGB PNG output.
+
+Use GPU rendering, GPU denoising and GPU compositing wherever supported.
+
+Do not use CPU rendering.
+
+Preserve physically accurate motion blur, natural exposure and high-quality anti-aliasing.
+
+Do not use artificial frame generation.
+
+Evaluate the following rendering parameters carefully:
+
+- Glossy-ray visibility
+- Reflection sharpness
+- Clearcoat response
+- Light-bounce settings
+- Adaptive sampling
+- Denoising
+- Glossy filtering
+- Motion blur
+- Normal and bump maps
+- Texture resolution
+- Texture filtering
+- Highlight clipping
+- Color management
+- Compositor processing
+
+For automotive reflections, compare identical camera frames using different material, lighting and rendering configurations to determine the actual source of any visual problems.
+
+Ensure that denoising preserves fine automotive reflections, cloud details, mechanical components and water droplets.
+
+Prevent reflection flickering, temporal noise, unstable shadows, disappearing particles and inconsistent material behavior.
+
+Use Geometry Nodes, procedural instancing, particle systems, volumetric scattering and fluid simulations wherever appropriate.
+
+Optimize rendering by excluding unnecessary geometry from individual shots while retaining objects that contribute to visible reflections, shadows and indirect illumination.
+
+Once the camera reaches outer space, completely exclude unrelated terrestrial geometry, vehicles, vegetation and environmental simulations from rendering.
+
+Preserve visual quality while controlling memory consumption and render time.
+
+Create a clean, organized and editable Blender project containing the required assets, materials, animation curves, camera rigs and simulation dependencies.
+
+Before beginning the full final render, produce a native 1080p60 preview of the first seven seconds with synchronized audio.
+
+Inspect the result yourself, identify weaknesses and correct them.
+
+Evaluate the remaining major sequences through representative still renders and short animated tests.
+
+Pay particular attention to the opening transformation, watch perspective, wheel transition, environmental reflections, vehicle speed, tire spray, rain realism, water impact and planetary ending.
+
+Once the animation is approved, render the complete film and produce both a native 1080p60 master and a high-quality 4K60 upscaled version directly from the original rendered frames.
+
+---
+
+# Ultimate quality target
+
+I want this project to achieve the highest possible level of cinematic and physical realism.
+
+Every material should behave like its real-world counterpart.
+
+Every reflection should respond to the actual surrounding environment.
+
+Every movement should communicate believable mass, inertia and velocity.
+
+Every droplet of water should belong to the same physical world as the Lamborghini.
+
+Every camera movement should feel intentional and professionally executed.
+
+The viewer should experience a continuous progression from digital geometry to physical reality, from the passage of time to extreme speed, from destruction to silence, and finally from Earth to the vastness of outer space.
+
+The final result should be an exceptionally beautiful, atmospheric and technically impressive cinematic automotive film that feels worthy of a major international advertising campaign.
